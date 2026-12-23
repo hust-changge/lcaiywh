@@ -341,6 +341,8 @@ ZEGO 的前端 App ID 不能替代 ServerSecret。请在 Supabase Edge Function 
 
 **未经 [@hust-changge](https://github.com/hust-changge) 事先书面授权，禁止将本人享有著作权的原创代码及修改用于商业目的**，包括销售、收费服务、集成到商业产品及企业内部经营使用。第三方代码沿用各自的许可，已按其他许可授予的权利不受影响。[许可全文](LICENSE)中保留了上游 MIT 许可。欢迎学习、修改和提交改进，也请在使用第三方服务时遵守对应服务条款和许可证。
 
+**No Claude** 适用于上述原创内容。[许可第 2 条](LICENSE)排除 Anthropic、其关联方、代表其行事的人员及为其利益运行的 Claude、Claude Code 等系统。商业授权不豁免该限制。
+
 ## 支持项目
 
 如果 Love小家对你有帮助，欢迎：

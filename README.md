@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/XTH-LOVE/Love-"><img src="https://img.shields.io/github/stars/XTH-LOVE/Love-?style=for-the-badge&color=ff6fae&label=Stars" alt="GitHub stars"></a>
   <a href="https://github.com/XTH-LOVE/Love-/network/members"><img src="https://img.shields.io/github/forks/XTH-LOVE/Love-?style=for-the-badge&color=9c6ade&label=Forks" alt="GitHub forks"></a>
-  <a href="https://github.com/XTH-LOVE/Love-/blob/HEAD/LICENSE"><img src="https://img.shields.io/github/license/XTH-LOVE/Love-?style=for-the-badge&color=7eb8e8" alt="MIT license"></a>
+  <a href="LICENSE">原创修改商用须授权</a>
   <a href="https://love-home.pages.dev/"><img src="https://img.shields.io/badge/Live%20Demo-love--home.pages.dev-f4a1c5?style=for-the-badge" alt="Live demo"></a>
 </p>
 
@@ -337,9 +337,9 @@ ZEGO 的前端 App ID 不能替代 ServerSecret。请在 Supabase Edge Function 
 
 可以。运行 `npm run generate` 后，把 `.output/public/` 部署到静态托管即可。Android 和 Windows 是额外的发布形态，不是 Web 使用的前置条件。
 
-## 开源协议
+## 许可协议
 
-本项目使用 [MIT License](LICENSE)。欢迎学习、修改和提交改进，也请在使用第三方服务时遵守对应服务条款和许可证。
+**未经 [@hust-changge](https://github.com/hust-changge) 事先书面授权，禁止将本人享有著作权的原创代码及修改用于商业目的**，包括销售、收费服务、集成到商业产品及企业内部经营使用。第三方代码沿用各自的许可，已按其他许可授予的权利不受影响。[许可全文](LICENSE)中保留了上游 MIT 许可。欢迎学习、修改和提交改进，也请在使用第三方服务时遵守对应服务条款和许可证。
 
 ## 支持项目
 
